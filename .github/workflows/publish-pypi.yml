@@ -1,9 +1,11 @@
 name: Publish to PyPI
 
 on:
-  push:
-    tags:
-      - "*"
+  # Tag pushes from semantic-release are skipped because the release commit
+  # contains "[skip ci]"; the release event is not affected by that.
+  release:
+    types:
+      - published
   workflow_dispatch:
 
 permissions: {}
