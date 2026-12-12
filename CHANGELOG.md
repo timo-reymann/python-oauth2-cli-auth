@@ -1,3 +1,9 @@
+## [3.1.0](https://github.com/timo-reymann/python-oauth2-cli-auth/compare/3.0.0...3.1.0) (2026-12-12)
+
+### Features
+
+* publish to PyPI via GitHub Actions trusted publishing ([#154](https://github.com/timo-reymann/python-oauth2-cli-auth/issues/154)) ([a9acabe](https://github.com/timo-reymann/python-oauth2-cli-auth/commit/a9acabee0ced296fbe830f19a6601f9f963a9b43))
+
 ## [3.0.0](https://github.com/timo-reymann/python-oauth2-cli-auth/compare/2.0.0...3.0.0) (2026-11-05)
 
 ### ⚠ BREAKING CHANGES
