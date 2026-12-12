@@ -1,3 +1,9 @@
+## [3.1.1](https://github.com/timo-reymann/python-oauth2-cli-auth/compare/3.1.0...3.1.1) (2026-12-12)
+
+### Bug Fixes
+
+* **ci:** allow manually triggering the PyPI publish workflow ([802efa0](https://github.com/timo-reymann/python-oauth2-cli-auth/commit/802efa0b3923e42247bc4013988e4f7db7c95926))
+
 ## [3.1.0](https://github.com/timo-reymann/python-oauth2-cli-auth/compare/3.0.0...3.1.0) (2026-12-12)
 
 ### Features
