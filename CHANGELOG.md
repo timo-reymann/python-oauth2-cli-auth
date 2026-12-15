@@ -1,3 +1,9 @@
+## [3.1.2](https://github.com/timo-reymann/python-oauth2-cli-auth/compare/3.1.1...3.1.2) (2026-12-15)
+
+### Bug Fixes
+
+* **ci:** publish to PyPI on GitHub release instead of tag push ([#155](https://github.com/timo-reymann/python-oauth2-cli-auth/issues/155)) ([82c3eb7](https://github.com/timo-reymann/python-oauth2-cli-auth/commit/82c3eb7dd4905dca3a2657255292080ee0186727))
+
 ## [3.1.1](https://github.com/timo-reymann/python-oauth2-cli-auth/compare/3.1.0...3.1.1) (2026-12-12)
 
 ### Bug Fixes
