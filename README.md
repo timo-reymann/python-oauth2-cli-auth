@@ -1,5 +1,6 @@
 oauth2-cli-auth
 ===
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/python-oauth2-cli-auth)](https://github.com/timo-reymann/python-oauth2-cli-auth/blob/main/LICENSE)
 [![CircleCI](https://circleci.com/gh/timo-reymann/python-oauth2-cli-auth.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/python-oauth2-cli-auth)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/python-oauth2-cli-auth?label=version)](https://github.com/timo-reymann/python-oauth2-cli-auth/releases)
@@ -19,16 +20,20 @@ oauth2-cli-auth
     Authenticate against OAuth2 Provider in Python CLIs
 </p>
 
-## Features
+## Background
 
-- Simple
-- Fancy callback page
+Building oauth2 integration for Python apps come quite handy, especially with Gitlab integration etc.
 
-## Requirements
+It is a bit cumbersome to do it manually everytime, existing solutions are way to overkill to put on this problem.
+So I created this small library without any dependencies besides the python standard library.
+
+## Install
+
+### Requirements
 
 - Python 3.9+
 
-## Installation
+
 
 ```sh
 pip install oauth2-cli-auth
@@ -77,28 +82,14 @@ except ValueError:
     print("Failed to obtain token")
 ```
 
-## Motivation
+## Features
 
-Building oauth2 integration for Python apps come quite handy, especially with Gitlab integration etc.
-
-It is a bit cumbersome to do it manually everytime, existing solutions are way to overkill to put on this problem.
-So I created this small library without any dependencies besides the python standard library.
+- Simple
+- Fancy callback page
 
 ## Documentation
 
 - [Library documentation](https://timo-reymann.github.io/python-oauth2-cli-auth)
-
-## Contributing
-
-I love your input! I want to make contributing to this project as easy and transparent as possible, whether it's:
-
-- Reporting a bug
-- Discussing the current state of the configuration
-- Submitting a fix
-- Proposing new features
-- Becoming a maintainer
-
-To get started please read the [Contribution Guidelines](./CONTRIBUTING.md).
 
 ## Development
 
@@ -120,3 +111,17 @@ poetry run pytest .
 poetry install
 ```
 
+## Contributing
+
+I love your input! I want to make contributing to this project as easy and transparent as possible, whether it's:
+
+- Reporting a bug
+- Discussing the current state of the configuration
+- Submitting a fix
+- Proposing new features
+- Becoming a maintainer
+
+To get started please read the [Contribution Guidelines](./CONTRIBUTING.md).
+
+## License
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
