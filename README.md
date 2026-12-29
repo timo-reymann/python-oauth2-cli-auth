@@ -1,5 +1,10 @@
 oauth2-cli-auth
 ===
+
+<p align="center">
+	<img width="300" src="https://raw.githubusercontent.com/timo-reymann/python-oauth2-cli-auth/main/.github/images/logo.png">
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![LICENSE](https://img.shields.io/github/license/timo-reymann/python-oauth2-cli-auth)](https://github.com/timo-reymann/python-oauth2-cli-auth/blob/main/LICENSE)
 [![CircleCI](https://circleci.com/gh/timo-reymann/python-oauth2-cli-auth.svg?style=shield)](https://app.circleci.com/pipelines/github/timo-reymann/python-oauth2-cli-auth)
@@ -15,9 +20,7 @@ oauth2-cli-auth
 [![pre-commit](https://img.shields.io/badge/%E2%9A%93%20%20pre--commit-enabled-success)](https://pre-commit.com/)
 
 <p align="center">
-	<img width="300" src="https://raw.githubusercontent.com/timo-reymann/python-oauth2-cli-auth/main/.github/images/logo.png">
-    <br />
-    Authenticate against OAuth2 Provider in Python CLIs
+Authenticate against OAuth2 Provider in Python CLIs
 </p>
 
 ## Background
